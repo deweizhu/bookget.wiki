@@ -40,8 +40,8 @@
    或[www.digitale-sammlungen.de](https://www.digitale-sammlungen.de/)
 1. [英国][牛津大学博德利图书馆](https://digital.bodleian.ox.ac.uk/collections/chinese-digitization-project/)
 1. [英国][大英图书馆（手稿本）](http://www.bl.uk/manuscripts/)
-1. [美国][familysearch.org 中國族譜收藏 1239-2014年](https://www.familysearch.org/search/collection/1787988)   
-   [美国][familysearch.org 家譜圖像](https://www.familysearch.org/records/images/)
+1. ~~[美国][familysearch.org 中國族譜收藏 1239-2014年](https://www.familysearch.org/search/collection/1787988)   
+   [美国][familysearch.org 家譜圖像](https://www.familysearch.org/records/images/)(已失效)~~
 1. [美国][史密森尼学会Smithsonian Institution](https://www.si.edu/)
 1. [美国][柏克莱加州大学东亚图书馆](https://digicoll.lib.berkeley.edu/search?&sf=title&so=a&rm=&p=collection%3A%27EAL%20Chinese%20Rare%20Books%27&ln=en)
 
