@@ -1,10 +1,4 @@
-# 捐赠方式
-
-- 如果bookget开源项目对你有帮助，可以通过以下方式赞助。
-- 本软件接受的捐赠是网络“打赏”，非商业技术支持或其它任何商业行为，请知晓。
-- Email：[zhudwi@foxmail.com](mailto:zhudwi@foxmail.com) (仅回复正式书信格式邮件，或涉及隐私问题的邮件)
-
-<a href="https://zhudw.cn/wiki/img/wechat.png"><img src="https://zhudw.cn/wiki/img/wechat.png" width="50%"></a>
+# 捐赠名单
 
 ### 捐赠名单
 
