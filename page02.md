@@ -1,3 +1,4 @@
+## 快速开始，牛刀小试
 从这儿开始，打开新世界。
 
 打开 [最新正式版网页](https://github.com/deweizhu/bookget/releases/latest), 下载匹配你操作系统的版本 (Windows, MacOS, 或 Linux),
