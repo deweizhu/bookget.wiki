@@ -341,3 +341,8 @@ https://lib.nomfoundation.org/collection/1/volume/357/
 ```
 http://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafeoO
 ```
+
+8. [韩国][高丽大学海外资料中心](https://kostma.korea.ac.kr/)
+```
+http://kostma.korea.ac.kr/viewer/viewerDes?uci=RIKS+CRMA+KSM-WZ.0000.0000-20090715.AS_BC_485&bookNum=&pageNum=
+```
