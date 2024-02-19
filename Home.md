@@ -82,4 +82,5 @@
 1. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)
 1. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
 1. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
+1. [韩国][高丽大学海外资料中心](https://kostma.korea.ac.kr/)
     
