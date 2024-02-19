@@ -326,18 +326,23 @@ https://lod.nl.go.kr/page/CNTS-00047981911
 https://lod.nl.go.kr/page/CNTS-00076977176
 https://lod.nl.go.kr/page/CNTS-00047968483
 ```
+5. [韩国][高丽大学海外资料中心](https://kostma.korea.ac.kr/)
+```
+http://kostma.korea.ac.kr/viewer/viewerDes?uci=RIKS+CRMA+KSM-WZ.0000.0000-20090715.AS_BC_485&bookNum=&pageNum=
+```
 
-5. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)  
+
+6. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)  
 ```
 https://viewer.rsl.ru/ru/rsl01008472836?page=1&rotate=0&theme=white
 ```
 
-6. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
+7. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
 ```
 https://lib.nomfoundation.org/collection/1/volume/357/
 ```
 
-7. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
+8. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
 ```
 http://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafeoO
 ```

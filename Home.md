@@ -79,6 +79,7 @@
 1. [韩国][奎章閣韓國語研究所](https://kyudb.snu.ac.kr/book/list.do)
 1. [韩国][国立历史研究所](https://sillok.history.go.kr/mc/main.do)
 1. [韩国][国家图书馆](https://www.nl.go.kr/EN/main/index.do)
+1. [韩国][高丽大学海外资料中心](https://kostma.korea.ac.kr/)
 1. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)
 1. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
 1. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
