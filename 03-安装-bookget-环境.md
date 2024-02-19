@@ -38,11 +38,14 @@ bookget -i urls.txt
 让我们再一次“简单粗暴”，在MacOSX系统下，打开「Terminal终端」（或者名字是 Bash / Shell / iTerm2，这不重要)。
 输入以下命令按“回车键Enter”：
 ```
-tar -xvf bookget_v1.0.3_macOS.tar.bz2
-cd bookget_v1.0.3_macOS
+#如果你的电脑没有安装wget，请手动从浏览器中下载bookget压缩包
+wget https://github.com/deweizhu/bookget/releases/download/24.0116/bookget-24.0116.macOS.tar.bz2
+#解压缩
+tar -xvf bookget-24.0116.macOS.tar.bz2
+cd bookget-24.0116.macOS
 sudo cp bookget /usr/local/bin/
 ```
-注意，当我们写这篇wiki说明的时候，最新版是`bookget 1.0.3`，MacOSX系统有intel处理器和M1/M2处理器。如果我们的电脑是M1/M2处理器，它对应的压缩包是`bookget_v1.0.3_macOS_M2.tar.bz2`。   
+注意，MacOSX系统有 Intel 处理器和 ARM(M1/M2)处理器。如果我们的电脑是 ARM 处理器，它对应的压缩包是[bookget-24.0116.macOS-arm64.tar.bz2](https://github.com/deweizhu/bookget/releases/download/24.0116/bookget-24.0116.macOS-arm64.tar.bz2)。   
 
 如果需要使用`dezoomify-rs` ，可以多输入下面一条命令，按“回车键Enter”。   
 `sudo cp dezoomify-rs /usr/local/bin/`
@@ -53,11 +56,12 @@ sudo cp bookget /usr/local/bin/
 让我们再一次“简单粗暴”，在Linux系统下，打开「Terminal终端」（或者名字是 Bash / Shell / iTerm2，这不重要)。
 输入以下命令按“回车键Enter”：
 ```
-tar -xvf bookget_v1.0.3_linux.tar.bz2
-cd bookget_v1.0.3_linux
+wget https://github.com/deweizhu/bookget/releases/download/24.0116/bookget-24.0116.linux-amd64.tar.bz2
+tar -xvf bookget-24.0116.linux-amd64.tar.bz2
+cd bookget-24.0116.linux-amd64
 sudo cp bookget /usr/local/bin/
 ```
-注意，当我们写这篇wiki说明的时候，最新版是`bookget 1.0.3`，如果需要使用`dezoomify-rs` ，可以多输入下面一条命令，按“回车键Enter”。   
+注意，如果需要使用`dezoomify-rs` ，可以多输入下面一条命令，按“回车键Enter”。   
 `sudo cp dezoomify-rs /usr/local/bin/`
 
 
