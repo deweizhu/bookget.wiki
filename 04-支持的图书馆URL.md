@@ -58,17 +58,12 @@ https://oyjy.wzlib.cn/resource/?id=62c56bb357de1ef36b1f5614
 ```
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9910003011/reader
 ```
-10. [中国][北京故宫博物院-故宫名画记](https://minghuaji.dpm.org.cn/)
-```
-https://minghuaji.dpm.org.cn/paint/appreciate?id=5smofke1r2qxhsolfpvrzadlyhsvpr7s
-https://m-minghuaji.dpm.org.cn/paint/appreciate?id=b0a15b3767a5c12089ec45563741112b
-```
 
-11. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
+10. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
 ```
 http://ouroots.nlc.cn/view.html?41510488-2-1-1-%E8%95%AD%E5%B1%B1%E6%B9%98%E5%8D%97%E9%9F%93%E6%B0%8F%E5%AE%B6%E8%AD%9C-SZJP00001
 ```
-12. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)   
+11. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)   
 
 ```
 https://www.ncpssd.org/Literature/fullTextRead?filePath=https%3A%2F%2Fft.ncpssd.org%2Fpdf%2Fgetn%2Fancient%2Fpdf%2F70017386.pdf
@@ -76,34 +71,34 @@ https://www.ncpssd.org/Literature/fullTextRead?filePath=https%3A%2F%2Fft.ncpssd.
 #下方页面，需创建 cookie.txt， 详见07 [高级]Cookie用户鉴权
 https://www.ncpssd.cn/Literature/articleinfo?id=GJ402771&type=Ancient&typename=%E5%8F%A4%E7%B1%8D&nav=5&barcodenum=70017604
 ```
-13. [中国][云南中医药大学古籍数字图书馆](http://guji.ynutcm.edu.cn/Yngj/Home/Index)
+12. [中国][云南中医药大学古籍数字图书馆](http://guji.ynutcm.edu.cn/Yngj/Home/Index)
 ```
 http://guji.ynutcm.edu.cn/Yngj/Data/Detail?id=7032
 ```
-14. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
+13. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
 ```
 http://dfz.yn.gov.cn/record/pdf?id=old060001
 ```
-15. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
+14. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
 ```
 https://digitalrepository.lib.hku.hk/catalog/1c18md13n
 https://digitalrepository.lib.hku.hk/catalog/8k71v868x
 ```
-16. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
+15. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
 ```
 https://www.szmuseum.com/Ancient/BookDetails/06a92a0c-498f-4d34-8b91-9d88cd801bfc
 ```
-17. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
+16. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
 ```
 https://jsgxgj.nju.edu.cn/#/resource/bookdetails?bookId=GJ-1668922900001
 ```
 
-18. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
+17. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 ```
 http://124.134.220.209:8100/index.php?ac=detail&id=400757
 http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 ```
-19. [中国][中央美術學院圖書館](https://dlibgate.cafa.edu.cn/ebook)
+18. [中国][中央美術學院圖書館](https://dlibgate.cafa.edu.cn/ebook)
 ```
 https://dlibgate.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ```
