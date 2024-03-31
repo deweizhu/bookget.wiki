@@ -158,7 +158,7 @@ https://digital.bodleian.ox.ac.uk/objects/310cb04e-6bce-44e3-85b5-03417c9644a8/
 http://www.bl.uk/manuscripts/Viewer.aspx?ref=or_6814!1_fs001r
 ```
 10. [美国][familysearch.org 中國族譜收藏 1239-2014年](https://www.familysearch.org/search/collection/1787988) 或  [familysearch.org 家譜圖像](https://www.familysearch.org/records/images/)   
-    参考「[07 [高级]Cookie用户鉴权](https://github.com/deweizhu/bookget/wiki/07-%5B%E9%AB%98%E7%BA%A7%5DCookie%E7%94%A8%E6%88%B7%E9%89%B4%E6%9D%83)」编写 cookie.txt 方法。
+
 ```
 https://www.familysearch.org/ark:/61903/3:1:3QS7-L9SM-C8KN?wc=3X27-MNY%3A1022211401%2C1021934502%2C1021937102%2C1021937602%2C1022419701&cc=1787988
 https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S9-WS92?view=explore&groupId=M94X-6HR
