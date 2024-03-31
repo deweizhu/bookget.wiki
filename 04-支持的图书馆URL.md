@@ -27,7 +27,7 @@ https://lbezone.hkust.edu.hk/bib/b1129168
 ```
 
 4. [中国][台北故宫博物院 – 善本古籍 ](https://rbk-doc.npm.edu.tw/)   
-   注：查阅相关Wiki [10 台北故宫博物院 善本古籍](https://github.com/deweizhu/bookget/wiki/10-%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2-%E5%96%84%E6%9C%AC%E5%8F%A4%E7%B1%8D)
+   注：详见右侧菜单 【09 台北故宫博物院 – 善本古籍】
 
 
 5. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
