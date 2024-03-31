@@ -2,7 +2,7 @@
 
 #  
 
-以下图书馆排名不分先后，按地区划分。
+以下图书馆排名不分先后，按地区划分。已失效的网站，将会从名单中删除。
 
 ### 中国地区数字图书馆：
 
@@ -10,9 +10,6 @@
 1. [中国][香港中文大学图书馆](https://repository.lib.cuhk.edu.hk/sc/collection)
 1. [中国][香港科技大学图书馆](https://lbezone.ust.hk/)
 1. [中国][台北故宫博物院 – 善本古籍 ](https://rbk-doc.npm.edu.tw/)
-1. [中国][四川省古籍数字图书馆](http://guji.sclib.org/qt-zxsk.html)
-1. [中国][云南省古籍数字图书馆](http://msq.ynlib.cn/)
-1. [中国][天一阁博物院古籍数字图书馆](https://gj.tianyige.com.cn/)
 1. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)
 1. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)
 1. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
@@ -27,7 +24,6 @@
 1. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
 1. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
 1. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
-1. [中国][江苏省珍贵古籍](http://218.2.105.121/#/library?value=2)
 1. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 1. [中国][中央美術學院圖書館](https://dlibgate.cafa.edu.cn/ebook)
 

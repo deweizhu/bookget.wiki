@@ -1,4 +1,5 @@
 bookget 不是无所不能，它目前仅支持约50+个数字图书馆。每个图书馆的下载地址不同，请仔细阅读下文。
+- 已失效的网站，将会从名单中删除。
 
 ### 中国地区数字图书馆：
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
@@ -28,65 +29,46 @@ https://lbezone.hkust.edu.hk/bib/b1129168
 4. [中国][台北故宫博物院 – 善本古籍 ](https://rbk-doc.npm.edu.tw/)   
    注：查阅相关Wiki [10 台北故宫博物院 善本古籍](https://github.com/deweizhu/bookget/wiki/10-%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2-%E5%96%84%E6%9C%AC%E5%8F%A4%E7%B1%8D)
 
-5. [中国][四川古籍数字图书馆](http://guji.sclib.org/qt-zxsk.html)   
-```
-http://guji.sclib.org/qt-tsxq.html?id=52
-http://guji.sclib.org/viewer.html?bookId=52#page=18&viewer=picture
-```
 
-6. [中国][云南古籍数字图书馆](http://msq.ynlib.cn/)   
-```
-http://msq.ynlib.cn/#/details/?id=1001
-http://msq.ynlib.cn/frontend/viewer.html?typeId=80&bookId=1001#/page=1&viewer=picture
-http://msq.ynlib.cn/frontend/viewer.html?typeId=80&bookId=29010654-0001#/page=2&viewer=picture
-```
-
-7. [中国][天一阁博物院古籍数字图书馆](https://gj.tianyige.com.cn/)
-
-```
-https://gj.tianyige.com.cn/SearchPage/c56c5afbb95f667c96c57b6d3b4c5f0c
-https://gj.tianyige.com.cn/Book?catalogId=c56c5afbb95f667c96c57b6d3b4c5f0c&directoryId=5adf0ab25f361ec4c96205023079c8b9&fascicleId=c3e3ee09cfbb2059c586207344310943
-```
-
-8. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
+5. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
    注：可通过微信小程序【粤通读】注册读者证。  
 ```
 http://gzdd.gzlib.gov.cn/Hrcanton/Search/ResultDetail?BookId=GZDD022601004
 http://gzdd.gzlib.gov.cn/Hrcanton/Search/ResultSummary?bookid=GZDD022601004&filename=GZDD022601004#
 ```
 
-9. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)   
+6. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)   
    注：可通过微信小程序【粤通读】注册读者证。
 ```
 https://yun.szlib.org.cn/stgj2021/srchshowbook?type=4&book_id=18269  
 https://yun.szlib.org.cn/stgj2021/srchshowbook?type=1&book_id=18017
 ```
 
-10. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
+7. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
 ```
 http://111.7.82.29:8090/productshow.php?cid=4&id=112
 ```
 
-11. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/)
+8. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/)
 ```
 https://oyjy.wzlib.cn/resource/?id=61e4c764505415b2e6921e5e
 https://oyjy.wzlib.cn/resource/?id=62c56bb357de1ef36b1f5614
 ```
-12. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw) 
+9. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw) 
 ```
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9910003011/reader
 ```
-13. [中国][北京故宫博物院-故宫名画记](https://minghuaji.dpm.org.cn/)
+10. [中国][北京故宫博物院-故宫名画记](https://minghuaji.dpm.org.cn/)
 ```
 https://minghuaji.dpm.org.cn/paint/appreciate?id=5smofke1r2qxhsolfpvrzadlyhsvpr7s
 https://m-minghuaji.dpm.org.cn/paint/appreciate?id=b0a15b3767a5c12089ec45563741112b
 ```
 
-14. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
+11. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
 ```
 http://ouroots.nlc.cn/view.html?41510488-2-1-1-%E8%95%AD%E5%B1%B1%E6%B9%98%E5%8D%97%E9%9F%93%E6%B0%8F%E5%AE%B6%E8%AD%9C-SZJP00001
 ```
-15. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)   
+12. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)   
 
 ```
 https://www.ncpssd.org/Literature/fullTextRead?filePath=https%3A%2F%2Fft.ncpssd.org%2Fpdf%2Fgetn%2Fancient%2Fpdf%2F70017386.pdf
@@ -94,38 +76,34 @@ https://www.ncpssd.org/Literature/fullTextRead?filePath=https%3A%2F%2Fft.ncpssd.
 #下方页面，需创建 cookie.txt， 详见07 [高级]Cookie用户鉴权
 https://www.ncpssd.cn/Literature/articleinfo?id=GJ402771&type=Ancient&typename=%E5%8F%A4%E7%B1%8D&nav=5&barcodenum=70017604
 ```
-16. [中国][云南中医药大学古籍数字图书馆](http://guji.ynutcm.edu.cn/Yngj/Home/Index)
+13. [中国][云南中医药大学古籍数字图书馆](http://guji.ynutcm.edu.cn/Yngj/Home/Index)
 ```
 http://guji.ynutcm.edu.cn/Yngj/Data/Detail?id=7032
 ```
-17. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
+14. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
 ```
 http://dfz.yn.gov.cn/record/pdf?id=old060001
 ```
-18. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
+15. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
 ```
 https://digitalrepository.lib.hku.hk/catalog/1c18md13n
 https://digitalrepository.lib.hku.hk/catalog/8k71v868x
 ```
-19. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
+16. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
 ```
 https://www.szmuseum.com/Ancient/BookDetails/06a92a0c-498f-4d34-8b91-9d88cd801bfc
 ```
-20. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
+17. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
 ```
 https://jsgxgj.nju.edu.cn/#/resource/bookdetails?bookId=GJ-1668922900001
 ```
-21. [中国][江苏省珍贵古籍](http://218.2.105.121/#/library?value=2)
-```
-#该站会封IP，使用单线程，等待20秒。终端命令行下执行：
- bookget -n=1 -speed=20 "http://218.2.105.121/#/details?id=0000113BY03-0001"
-```
-22. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
+
+18. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 ```
 http://124.134.220.209:8100/index.php?ac=detail&id=400757
 http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 ```
-23. [中国][中央美術學院圖書館](https://dlibgate.cafa.edu.cn/ebook)
+19. [中国][中央美術學院圖書館](https://dlibgate.cafa.edu.cn/ebook)
 ```
 https://dlibgate.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ```
