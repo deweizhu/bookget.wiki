@@ -103,6 +103,11 @@ http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 https://dlibgate.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ```
 
+19. [中国][寧波天一閣博物院](https://gj.tianyige.com.cn/)
+```
+https://gj.tianyige.com.cn/SearchPage/3e77c3c520bee9e1241f5fbccb4add76
+```
+
 
 ### 欧美数字图书馆：
 1. [美国][哈佛大学图书馆](https://hollis.harvard.edu/) - [哈佛燕京图书馆](https://gj.library.sh.cn/org/harvard) - [
