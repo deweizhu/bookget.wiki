@@ -5,7 +5,7 @@
 ### 04. [支持的图书馆URL](https://github.com/deweizhu/bookget/wiki/04-%E6%94%AF%E6%8C%81%E7%9A%84%E5%9B%BE%E4%B9%A6%E9%A6%86URL)
 ### 05. [IIIF 通用下载](https://github.com/deweizhu/bookget/wiki/05-IIIF-%E9%80%9A%E7%94%A8%E4%B8%8B%E8%BD%BD)
 ### 06. [[高级]Cookie用户鉴权](https://github.com/deweizhu/bookget/wiki/06-%5B%E9%AB%98%E7%BA%A7%5DCookie%E7%94%A8%E6%88%B7%E9%89%B4%E6%9D%83)
-### 07. [常用命令参数](https://github.com/deweizhu/bookget/wiki/07-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0)
+### 07. [一些小技巧](https://github.com/deweizhu/bookget/wiki/07--%E4%B8%80%E4%BA%9B%E5%B0%8F%E6%8A%80%E5%B7%A7)
 ### 08. [香港中文大学图书馆](https://github.com/deweizhu/bookget/wiki/08-%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%E5%9B%BE%E4%B9%A6%E9%A6%86)
 ### 09. [台北故宫博物院 善本古籍](https://github.com/deweizhu/bookget/wiki/09-%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2-%E5%96%84%E6%9C%AC%E5%8F%A4%E7%B1%8D)
 ### 10. [韩国国家图书馆](https://github.com/deweizhu/bookget/wiki/10-%E9%9F%A9%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9B%BE%E4%B9%A6%E9%A6%86)
