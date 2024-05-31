@@ -104,10 +104,10 @@ http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 https://gj.tianyige.com.cn/SearchPage/3e77c3c520bee9e1241f5fbccb4add76
 ```
 
-[//]: # (19. [中国][中央美術學院圖書館]&#40;http://lib.cafa.edu.cn/digital-library.html&#41;)
-[//]: # (```)
-[//]: # (http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1)
-[//]: # (```)
+19. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
+```
+http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1
+```
 
 
 ### 欧美数字图书馆：
