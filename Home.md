@@ -23,8 +23,9 @@
 1. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
 1. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
 1. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
-1. [中国][中央美術學院圖書館](https://dlibgate.cafa.edu.cn/ebook)
 1. [中国][寧波天一閣博物院](https://gj.tianyige.com.cn/)
+
+[//]: # (1. [中国][中央美術學院圖書館]&#40;http://lib.cafa.edu.cn/digital-library.html&#41;)
 
 
 ### 欧美数字图书馆：

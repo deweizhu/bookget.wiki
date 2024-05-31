@@ -98,15 +98,16 @@ https://jsgxgj.nju.edu.cn/#/resource/bookdetails?bookId=GJ-1668922900001
 http://124.134.220.209:8100/index.php?ac=detail&id=400757
 http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 ```
-18. [中国][中央美術學院圖書館](https://dlibgate.cafa.edu.cn/ebook)
-```
-https://dlibgate.cafa.edu.cn/ebook/item/7294-n-a?offset=1
-```
 
-19. [中国][寧波天一閣博物院](https://gj.tianyige.com.cn/)
+18. [中国][寧波天一閣博物院](https://gj.tianyige.com.cn/)
 ```
 https://gj.tianyige.com.cn/SearchPage/3e77c3c520bee9e1241f5fbccb4add76
 ```
+
+[//]: # (19. [中国][中央美術學院圖書館]&#40;http://lib.cafa.edu.cn/digital-library.html&#41;)
+[//]: # (```)
+[//]: # (http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1)
+[//]: # (```)
 
 
 ### 欧美数字图书馆：
