@@ -331,9 +331,8 @@ http://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafeoO
 http://kostma.korea.ac.kr/viewer/viewerDes?uci=RIKS+CRMA+KSM-WZ.0000.0000-20090715.AS_BC_485&bookNum=&pageNum=
 ```
 
-9. [中国][四川古籍](https://guji.sclib.org/)、[云南古籍](https://msq.ynlib.cn/)、[湖北古籍方志](https://gjpt.library.hb.cn:8991)   
- 
-人工处理方法：复制以下网址，手动替换图片ID `/数字/`
+9. [中国][四川古籍](https://guji.sclib.org/)、[云南古籍](https://msq.ynlib.cn/)、[湖北古籍方志](https://gjpt.library.hb.cn:8991)  、[江苏古籍](http://zggj.jslib.org.cn/) 
+ 使用 F12 打开浏览器【开发者工具】，复制图像碎片网址。 图片网址 /tiles/ 后面的内容删除，改成 /tiles/infos.json 即可。或复制以下网址，手动替换图书ID `/图书ID/tiles/` 。
 
 ```
 // 湖北古籍方志 
@@ -342,6 +341,8 @@ http://gjpt.library.hb.cn:8991/f-medias/1840/tiles/infos.json
 https://guji.sclib.org/medias/1122/tiles/infos.json
 // 云南古籍 
 http://msq.ynlib.cn/medias2022/1101/tiles/infos.json
+// 江苏古籍
+http://zggj.jslib.org.cn/medias-2024/WYYL-000001/tiles/infos.json
 ```
 
 例如：四川古籍《于湖居士文集》 页面网址：https://guji.sclib.org/#/book_detail?id=1101 它的图片ID是 1101
