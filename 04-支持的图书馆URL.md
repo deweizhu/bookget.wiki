@@ -172,6 +172,9 @@ https://www.familysearch.org/records/images/image-details?rmsId=TH-1942-28835-18
 https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MC-ZS8F-4?cat=1101921
 ```
 或尝试把网址 ？问号后面的内容删除，直接下载微卷。
+```
+https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DL-LLT2
+```
 
 11. [美国][史密森尼学会Smithsonian Institution](https://www.si.edu/) [中国艺术合集](https://asia-archive.si.edu/collections-area/chinese/)   
     注：中国艺术合集，需要手动查找IIIF **View Manifest** 或 **View Mirador Viewer** 链接，即格式类似下面第2、第3行URL。
