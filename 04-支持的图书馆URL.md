@@ -346,6 +346,7 @@ http://gjpt.library.hb.cn:8991/f-medias/1840/tiles/infos.json
 https://guji.sclib.org/medias/1122/tiles/infos.json
 // 云南古籍 
 http://msq.ynlib.cn/medias2022/1101/tiles/infos.json
+http://msq.ynlib.cn/medias/HG290110020240004-0001/tiles/infos.json
 // 江苏古籍
 http://zggj.jslib.org.cn/medias-2024/WYYL-000001/tiles/infos.json
 ```
