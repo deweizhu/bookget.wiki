@@ -99,12 +99,7 @@ http://124.134.220.209:8100/index.php?ac=detail&id=400757
 http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 ```
 
-18. [中国][寧波天一閣博物院](https://gj.tianyige.com.cn/)
-```
-https://gj.tianyige.com.cn/SearchPage/3e77c3c520bee9e1241f5fbccb4add76
-```
-
-19. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
+18. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
 ```
 http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ```
@@ -112,7 +107,8 @@ http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 
 ### 欧美数字图书馆：
 1. [美国][哈佛大学图书馆](https://hollis.harvard.edu/) - [哈佛燕京图书馆](https://gj.library.sh.cn/org/harvard) - [
-      Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)
+      Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)   
+提示：大陆IP不可下载，请使用海外IP。
 ```
 https://iiif.lib.harvard.edu/manifests/view/drs:53262215
 https://curiosity.lib.harvard.edu/chinese-rare-books/catalog/49-990080842120203941
