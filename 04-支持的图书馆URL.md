@@ -49,10 +49,12 @@ https://yun.szlib.org.cn/stgj2021/srchshowbook?type=1&book_id=18017
 http://111.7.82.29:8090/productshow.php?cid=4&id=112
 ```
 
-8. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/)
+8. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/) / [温州市图书馆-新版](https://arcgxhpv7cw0.db.wzlib.cn/search.html)
 ```
+https://oyjy.wzlib.cn/resource/?id=62c6c1b0417eaa3687cb08bf
 https://oyjy.wzlib.cn/resource/?id=61e4c764505415b2e6921e5e
-https://oyjy.wzlib.cn/resource/?id=62c56bb357de1ef36b1f5614
+https://arcgxhpv7cw0.db.wzlib.cn/detail.html?id=200738&isTopic=1
+https://arcgxhpv7cw0.db.wzlib.cn/detail.html?id=530050&isTopic=1
 ```
 9. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw) 
 ```

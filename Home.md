@@ -13,7 +13,7 @@
 1. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)
 1. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)
 1. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
-1. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/)
+1. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/) / [温州市图书馆-新版](https://arcgxhpv7cw0.db.wzlib.cn/search.html)
 1. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw)
 1. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
 1. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.cn/Literature/ancientbooklist?nav=5)
