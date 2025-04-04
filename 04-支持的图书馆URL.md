@@ -190,7 +190,7 @@ https://digital.onb.ac.at/OnbViewer/viewer.faces?doc=ABO_%2BZ43213808
 1. [日本][京都大学图书馆](https://rmda.kulib.kyoto-u.ac.jp/)
 
 ```
-https://rmda.kulib.kyoto-u.ac.jp/item/rb00024956
+https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00024956/manifest.json
 ```
 2. [日本][国立国会图书馆](http://dl.ndl.go.jp/)
 ```
