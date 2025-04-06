@@ -110,7 +110,7 @@ http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ### 欧美数字图书馆：
 1. [美国][哈佛大学图书馆](https://hollis.harvard.edu/) - [哈佛燕京图书馆](https://gj.library.sh.cn/org/harvard) - [
       Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)   
-提示：大陆IP不可下载，请使用海外IP。
+提示：中国大陆地区 IP 地址无法下载。 
 ```
 https://iiif.lib.harvard.edu/manifests/view/drs:53262215
 https://curiosity.lib.harvard.edu/chinese-rare-books/catalog/49-990080842120203941
@@ -297,7 +297,7 @@ https://sillok.history.go.kr/imageViewer/?levelId=msilok_001
 https://sillok.history.go.kr/qImageViewer/?levelId=qsilok_002
 ```
 4. [韩国][国家图书馆](https://www.nl.go.kr/EN/main/index.do)  
-   注：请阅读 [11 韩国国家图书馆](https://github.com/deweizhu/bookget/wiki/11-%E9%9F%A9%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9B%BE%E4%B9%A6%E9%A6%86)
+   注：请阅读 [10 韩国国家图书馆](https://github.com/deweizhu/bookget/wiki/10-%E9%9F%A9%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9B%BE%E4%B9%A6%E9%A6%86)
 ```
 https://lod.nl.go.kr/page/CNTS-00047981911
 https://lod.nl.go.kr/page/CNTS-00076977176
