@@ -1,7 +1,1 @@
-# Default ignored files
-/target/
-/dist/
-*.exe
-/.idea/
-.fleet/
-*.xml
+.idea

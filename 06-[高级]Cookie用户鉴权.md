@@ -13,4 +13,4 @@
 https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S9-WS92?view=explore&groupId=M94X-6HR
 ```
 
-圖文教程參考：[香港中文大學圖書館](https://github.com/deweizhu/bookget/wiki/08-%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%E5%9B%BE%E4%B9%A6%E9%A6%86)
+圖文教程參考：[香港中文大學圖書館](https://dev.azure.com/zhudw/bookget/_wiki/wikis/bookget_wiki/22/08-%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%E5%9B%BE%E4%B9%A6%E9%A6%86)

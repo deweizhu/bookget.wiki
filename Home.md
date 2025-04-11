@@ -2,14 +2,14 @@
 
 #  
 
-以下图书馆排名不分先后，按地区划分。已失效的网站，将会从名单中删除。
+以下图书馆排名不分先后，按地区划分。
+- 最后更新： 2025/5/11
 
 ### 中国地区数字图书馆：
 
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
 1. [中国][香港中文大学图书馆](https://repository.lib.cuhk.edu.hk/sc/collection)
 1. [中国][香港科技大学图书馆](https://lbezone.ust.hk/)
-1. [中国][台北故宫博物院 – 善本古籍 ](https://rbk-doc.npm.edu.tw/)
 1. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)
 1. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)
 1. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
@@ -17,7 +17,6 @@
 1. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw)
 1. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
 1. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.cn/Literature/ancientbooklist?nav=5)
-1. [中国][云南中医药大学古籍数字图书馆](http://guji.ynutcm.edu.cn/Yngj/Home/Index)
 1. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
 1. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
 1. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
@@ -73,9 +72,8 @@
 1. [韩国][奎章閣韓國語研究所](https://kyudb.snu.ac.kr/book/list.do)
 1. [韩国][国立历史研究所](https://sillok.history.go.kr/mc/main.do)
 1. [韩国][国家图书馆](https://www.nl.go.kr/EN/main/index.do)
-1. [韩国][高丽大学海外资料中心](https://kostma.korea.ac.kr/)
+1. [韩国][高丽大学海外资料中心](http://kostma.korea.ac.kr/)
 1. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)
 1. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
 1. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
-1. [韩国][高丽大学海外资料中心](https://kostma.korea.ac.kr/)
     
