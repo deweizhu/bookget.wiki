@@ -1,5 +1,5 @@
 bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址（URL）格式不同。
-- 最后更新： 2025/4/11  
+- 最后更新： 2025/4/15  
 
 ### 中国地区数字图书馆：
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
@@ -78,22 +78,19 @@ http://dfz.yn.gov.cn/record/pdf?id=old060001
 https://digitalrepository.lib.hku.hk/catalog/1c18md13n
 https://digitalrepository.lib.hku.hk/catalog/8k71v868x
 ```
-13. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
-```
-https://www.szmuseum.com/Ancient/BookDetails/06a92a0c-498f-4d34-8b91-9d88cd801bfc
-```
-14. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
+
+13. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
 ```
 https://jsgxgj.nju.edu.cn/#/resource/bookdetails?bookId=GJ-1668922900001
 ```
 
-15. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
+14. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 ```
 http://124.134.220.209:8100/index.php?ac=detail&id=400757
 http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 ```
 
-16. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
+15. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
 ```
 http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ```

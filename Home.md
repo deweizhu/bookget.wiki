@@ -3,7 +3,7 @@
 #  
 
 以下图书馆排名不分先后，按地区划分。
-- 最后更新： 2025/5/11
+- 最后更新： 2025/4/15
 
 ### 中国地区数字图书馆：
 
@@ -19,7 +19,6 @@
 1. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.cn/Literature/ancientbooklist?nav=5)
 1. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
 1. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
-1. [中国][苏州博物馆-古籍](https://www.szmuseum.com/Ancient/BookList/zggj)
 1. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
 1. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 1. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
