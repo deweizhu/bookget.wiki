@@ -14,54 +14,58 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
 http://read.nlc.cn/OutOpenBook/OpenTwoObjectBook?aid=403&bid=70497.0&cid=125156
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001060125
 ```
+2. [中国][中华古籍智慧服务平台](https://guji.nlc.cn/)
+```text
+https://guji.nlc.cn/resource/resourceDetail?id=1001254&type=ziyuan
+```
 
-2. [中国][香港中文大学图书馆](https://repository.lib.cuhk.edu.hk/sc/collection)
+3. [中国][香港中文大学图书馆](https://repository.lib.cuhk.edu.hk/sc/collection)
 ```
 https://repository.lib.cuhk.edu.hk/sc/item/cuhk-412225#page/1/mode/2up
 https://repository.lib.cuhk.edu.hk/sc/islandora/object/cuhk%3A3270169
 ```
 
-3. [中国][香港科技大学图书馆](https://lbezone.hkust.edu.hk/rse/?s=*&sort=pubyear&order=asc&scopename=chinese-collection)
+4. [中国][香港科技大学图书馆](https://lbezone.hkust.edu.hk/rse/?s=*&sort=pubyear&order=asc&scopename=chinese-collection)
 ```
 https://lbezone.hkust.edu.hk/bib/b1129168
 ```
 
-4. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
+5. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
    注：可通过微信小程序【粤通读】注册读者证。  
 ```
 http://gzdd.gzlib.gov.cn/Hrcanton/Search/ResultDetail?BookId=GZDD022601004
 http://gzdd.gzlib.gov.cn/Hrcanton/Search/ResultSummary?bookid=GZDD022601004&filename=GZDD022601004#
 ```
 
-5. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)   
+6. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)   
    注：可通过微信小程序【粤通读】注册读者证。
 ```
 https://yun.szlib.org.cn/stgj2021/srchshowbook?type=4&book_id=18269  
 https://yun.szlib.org.cn/stgj2021/srchshowbook?type=1&book_id=18017
 ```
 
-6. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
+7. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
 ```
 http://111.7.82.29:8090/productshow.php?cid=4&id=112
 ```
 
-7. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/) / [温州市图书馆-新版](https://arcgxhpv7cw0.db.wzlib.cn/search.html)
+8. [中国][温州市图书馆-瓯越记忆](https://oyjy.wzlib.cn/pdf/) / [温州市图书馆-新版](https://arcgxhpv7cw0.db.wzlib.cn/search.html)
 ```
 https://oyjy.wzlib.cn/resource/?id=62c6c1b0417eaa3687cb08bf
 https://oyjy.wzlib.cn/resource/?id=61e4c764505415b2e6921e5e
 https://arcgxhpv7cw0.db.wzlib.cn/detail.html?id=200738&isTopic=1
 https://arcgxhpv7cw0.db.wzlib.cn/detail.html?id=530050&isTopic=1
 ```
-8. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw) 
+9. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw) 
 ```
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9910003011/reader
 ```
 
-9. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
+10. [中国][中华寻根网（国图）](http://ouroots.nlc.cn/genealogyCulture.html)
 ```
 http://ouroots.nlc.cn/view.html?41510488-2-1-1-%E8%95%AD%E5%B1%B1%E6%B9%98%E5%8D%97%E9%9F%93%E6%B0%8F%E5%AE%B6%E8%AD%9C-SZJP00001
 ```
-10. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)   
+11. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)   
 
 ```
 https://www.ncpssd.org/Literature/fullTextRead?filePath=https%3A%2F%2Fft.ncpssd.org%2Fpdf%2Fgetn%2Fancient%2Fpdf%2F70017386.pdf
@@ -69,28 +73,28 @@ https://www.ncpssd.org/Literature/fullTextRead?filePath=https%3A%2F%2Fft.ncpssd.
 #下方页面，需创建 cookie.txt， 详见07 [高级]Cookie用户鉴权
 https://www.ncpssd.cn/Literature/articleinfo?id=GJ402771&type=Ancient&typename=%E5%8F%A4%E7%B1%8D&nav=5&barcodenum=70017604
 ```
-11. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
+12. [中国][云南数字方志馆](http://dfz.yn.gov.cn/record/home)
 ```
 http://dfz.yn.gov.cn/record/pdf?id=old060001
 ```
-12. [中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
+[中国][香港大学数字图书馆](https://digitalrepository.lib.hku.hk/)
 ```
 https://digitalrepository.lib.hku.hk/catalog/1c18md13n
 https://digitalrepository.lib.hku.hk/catalog/8k71v868x
 ```
 
-13. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
+14. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
 ```
 https://jsgxgj.nju.edu.cn/#/resource/bookdetails?bookId=GJ-1668922900001
 ```
 
-14. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
+15. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 ```
 http://124.134.220.209:8100/index.php?ac=detail&id=400757
 http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 ```
 
-15. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
+16. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
 ```
 http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ```
