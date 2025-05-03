@@ -3,7 +3,7 @@
 #  
 
 以下图书馆排名不分先后，按地区划分。
-- 最后更新： 2025/4/15
+- 最后更新： 2025/5/3
 
 ### 中国地区数字图书馆：
 
@@ -70,7 +70,6 @@
 
 1. [世界][國際敦煌項目](http://idp.nlc.cn/)
 1. [韩国][奎章閣韓國語研究所](https://kyudb.snu.ac.kr/book/list.do)
-1. [韩国][国立历史研究所](https://sillok.history.go.kr/mc/main.do)
 1. [韩国][国家图书馆](https://www.nl.go.kr/EN/main/index.do)
 1. [韩国][高丽大学海外资料中心](http://kostma.korea.ac.kr/)
 1. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)

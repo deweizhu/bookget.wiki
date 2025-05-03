@@ -1,5 +1,5 @@
 bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址（URL）格式不同。
-- 最后更新： 2025/4/15  
+- 最后更新： 2025/5/3
 
 ### 中国地区数字图书馆：
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
@@ -283,41 +283,35 @@ https://kyudb.snu.ac.kr/pf01/rendererImg.do?item_cd=JWS&book_cd=GK12719_00&vol_n
 https://kyudb.snu.ac.kr/book/view.do?book_cd=GC02365_00
 ```
 
-3. [韩国][国立历史研究所](https://sillok.history.go.kr/mc/main.do)   
-   注：只测试下载【明实录、清实录】
-```
-https://sillok.history.go.kr/imageViewer/?levelId=msilok_001
-https://sillok.history.go.kr/qImageViewer/?levelId=qsilok_002
-```
-4. [韩国][国家图书馆](https://www.nl.go.kr/EN/main/index.do)  
+3. [韩国][国家图书馆](https://www.nl.go.kr/EN/main/index.do)  
    注：请阅读 [10 韩国国家图书馆](https://github.com/deweizhu/bookget/wiki/10-%E9%9F%A9%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9B%BE%E4%B9%A6%E9%A6%86)
 ```
 https://lod.nl.go.kr/page/CNTS-00047981911
 https://lod.nl.go.kr/page/CNTS-00076977176
 https://lod.nl.go.kr/page/CNTS-00047968483
 ```
-5. [韩国][高丽大学海外资料中心](http://kostma.korea.ac.kr/)
+4. [韩国][高丽大学海外资料中心](http://kostma.korea.ac.kr/)
 ```
 http://kostma.korea.ac.kr/viewer/viewerDes?uci=RIKS+CRMA+KSM-WZ.0000.0000-20090715.AS_BC_485&bookNum=&pageNum=
 ```
 
 
-6. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)  
+5. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)  
 ```
 https://viewer.rsl.ru/ru/rsl01008472836?page=1&rotate=0&theme=white
 ```
 
-7. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
+6. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
 ```
 https://lib.nomfoundation.org/collection/1/volume/357/
 ```
 
-8. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
+7. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
 ```
 http://hannom.nlv.gov.vn/hannom/cgi-bin/hannom?a=d&d=BNTwEHieafeoO
 ```
 
-9. [中国][四川古籍](https://guji.sclib.org/)、[云南古籍](https://msq.ynlib.cn/)、[湖北古籍方志](https://gjpt.library.hb.cn:8991)  、[江苏古籍](http://zggj.jslib.org.cn/)   
+8. [中国][四川古籍](https://guji.sclib.org/)、[云南古籍](https://msq.ynlib.cn/)、[湖北古籍方志](https://gjpt.library.hb.cn:8991)  、[江苏古籍](http://zggj.jslib.org.cn/)   
 使用 F12 打开浏览器【开发者工具】，复制图像碎片网址。 图片网址 /tiles/ 后面的内容删除，改成 /tiles/infos.json 即可。或复制以下网址，手动替换图书ID `/图书ID/tiles/` 。
 
 ```
