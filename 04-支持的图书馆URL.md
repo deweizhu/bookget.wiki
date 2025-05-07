@@ -1,5 +1,5 @@
 bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址（URL）格式不同。
-- 最后更新： 2025/5/3
+- 最后更新： 2025/5/6
 
 ### 中国地区数字图书馆：
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
@@ -193,6 +193,7 @@ https://dl.ndl.go.jp/pid/2532360/1/1
 3. [日本][E国宝e-Museum]( https://emuseum.nich.go.jp/)
 ```
 https://emuseum.nich.go.jp/detail?content_base_id=100168&content_part_id=009&langId=zh&webView=
+https://emuseum.nich.go.jp/iiifapi/100243001/manifest.json
 ```
 4. [日本][宫内厅书陵部](https://db2.sido.keio.ac.jp/kanseki/T_bib_search.php)
 ```
