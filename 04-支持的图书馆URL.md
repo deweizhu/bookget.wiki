@@ -1,5 +1,5 @@
 bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址（URL）格式不同。
-- 最后更新： 2025/5/6
+- 最后更新： 2025/5/8
 
 ### 中国地区数字图书馆：
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
@@ -99,6 +99,10 @@ http://124.134.220.209:8100/index.php?ac=catalog&id=2806795
 http://dlib.cafa.edu.cn/ebook/item/7294-n-a?offset=1
 ```
 
+17. [中国][抗日战争与近代中日关系文献数据平台](https://www.modernhistory.org.cn)
+```
+https://www.modernhistory.org.cn/#/DocumentDetails_qk?fileCode=9999_qk_00005&title=%E5%90%91%E5%AF%BC
+```
 
 ### 欧美数字图书馆：
 1. [美国][哈佛大学图书馆](https://hollis.harvard.edu/) - [哈佛燕京图书馆](https://gj.library.sh.cn/org/harvard) - [
