@@ -189,6 +189,7 @@ https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00024956/manifest.json
 ```
 2. [日本][国立国会图书馆](http://dl.ndl.go.jp/)
 ```
+https://dl.ndl.go.jp/api/iiif/2592420/manifest.json
 https://dl.ndl.go.jp/pid/2545997
 https://dl.ndl.go.jp/pid/2532360/1/1
 ```
