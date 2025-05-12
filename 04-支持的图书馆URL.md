@@ -1,5 +1,5 @@
 bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址（URL）格式不同。
-- 最后更新： 2025/5/8
+- 最后更新： 2025/5/12
 
 ### 中国地区数字图书馆：
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
@@ -106,12 +106,10 @@ https://www.modernhistory.org.cn/#/DocumentDetails_qk?fileCode=9999_qk_00005&tit
 
 ### 欧美数字图书馆：
 1. [美国][哈佛大学图书馆](https://hollis.harvard.edu/) - [哈佛燕京图书馆](https://gj.library.sh.cn/org/harvard) - [
-      Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)   
-提示：中国大陆地区 IP 地址无法下载。 
+      Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)
 ```
 https://iiif.lib.harvard.edu/manifests/view/drs:53262215
-https://curiosity.lib.harvard.edu/chinese-rare-books/catalog/49-990080842120203941
-https://listview.lib.harvard.edu/lists/drs-54194370
+https://iiif.lib.harvard.edu/manifests/drs:53262215
 ```
 
 2. [美国][hathitrust数字图书馆](https://www.hathitrust.org/)
