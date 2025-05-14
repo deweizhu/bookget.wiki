@@ -1,7 +1,9 @@
 bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址（URL）格式不同。
-1. 最后更新： 2025/5/14
+
+最后更新： 2025/5/14
 
 ### 中国地区数字图书馆：
+
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
    ```text
    多册：http://read.nlc.cn/allSearch/searchDetail?searchType=1002&showType=1&indexName=data_892&fid=411999021002
@@ -30,21 +32,19 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    https://lbezone.hkust.edu.hk/bib/b1129168
    ```
 
-1.  [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
-   注：可通过微信小程序【粤通读】注册读者证。  
+1. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
+   注：可通过微信小程序【粤通读】注册读者证。
    ```text
    http://gzdd.gzlib.gov.cn/Hrcanton/Search/ResultDetail?BookId=GZDD022601004
    http://gzdd.gzlib.gov.cn/Hrcanton/Search/ResultSummary?bookid=GZDD022601004&filename=GZDD022601004#
    ```
-
 1. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)   
    注：可通过微信小程序【粤通读】注册读者证。
    ```text
    https://yun.szlib.org.cn/stgj2021/srchshowbook?type=4&book_id=18269  
    https://yun.szlib.org.cn/stgj2021/srchshowbook?type=1&book_id=18017
    ```
-
-1.  [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
+1. [中国][洛阳市图书馆](http://111.7.82.29:8090/index.php)
    ```text
    http://111.7.82.29:8090/productshow.php?cid=4&id=112
    ```
@@ -56,7 +56,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    https://arcgxhpv7cw0.db.wzlib.cn/detail.html?id=200738&isTopic=1
    https://arcgxhpv7cw0.db.wzlib.cn/detail.html?id=530050&isTopic=1
    ```
-1. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw) 
+1. [中国][臺灣華文電子書庫](https://taiwanebook.ncl.edu.tw/zh-tw)
    ```text
    https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9910003011/reader
    ```
@@ -65,7 +65,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```text
    http://ouroots.nlc.cn/view.html?41510488-2-1-1-%E8%95%AD%E5%B1%B1%E6%B9%98%E5%8D%97%E9%9F%93%E6%B0%8F%E5%AE%B6%E8%AD%9C-SZJP00001
    ```
-1. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)   
+1. [中国][国家哲学社会科学文献中心-古籍](https://www.ncpssd.org/Literature/ancientbooklist?nav=5)
 
    ```text
    https://www.ncpssd.org/Literature/fullTextRead?filePath=https%3A%2F%2Fft.ncpssd.org%2Fpdf%2Fgetn%2Fancient%2Fpdf%2F70017386.pdf
@@ -105,8 +105,9 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```
 
 ### 欧美数字图书馆：
+
 1. [美国][哈佛大学图书馆](https://hollis.harvard.edu/) 1. [哈佛燕京图书馆](https://gj.library.sh.cn/org/harvard) 1. [
-      Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)
+   Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)
    ```text
    https://iiif.lib.harvard.edu/manifests/view/drs:53262215
    https://iiif.lib.harvard.edu/manifests/drs:53262215
@@ -126,12 +127,12 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    https://figgy.princeton.edu/concern/scanned_resources/b7b38129-0454-4167-9211-6706b95e1c33/manifest
    ```
 
-1. [美国][国会图书馆](https://www.loc.gov/collections/chinese-rare-books/)   
+1. [美国][国会图书馆](https://www.loc.gov/collections/chinese-rare-books/)
    ```text
    https://www.loc.gov/item/2014514163/
    ```
 
-1.  [美国][斯坦福大学图书馆](https://searchworks.stanford.edu/?f%5Baccess_facet%5D%5B%5D=Online&f%5Bbuilding_facet%5D%5B%5D=East+Asia&f%5Bformat_main_ssim%5D%5B%5D=Book&f%5Blanguage%5D%5B%5D=Chinese&utf8=%E2%9C%93)
+1. [美国][斯坦福大学图书馆](https://searchworks.stanford.edu/?f%5Baccess_facet%5D%5B%5D=Online&f%5Bbuilding_facet%5D%5B%5D=East+Asia&f%5Bformat_main_ssim%5D%5B%5D=Book&f%5Blanguage%5D%5B%5D=Chinese&utf8=%E2%9C%93)
    ```text
    https://searchworks.stanford.edu/view/4182111   
    ```
@@ -142,7 +143,8 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3343671770&PHYSID=PHYS_0001
    ```
 
-1.  [德国][巴伐利亚州立图书馆](https://ostasien.digitale-sammlungen.de/)或[www.digitale-sammlungen.de](https://www.digitale-sammlungen.de/)   
+1. [德国][巴伐利亚州立图书馆](https://ostasien.digitale-sammlungen.de/)
+   或[www.digitale-sammlungen.de](https://www.digitale-sammlungen.de/)
    ```text
    https://ostasien.digitale-sammlungen.de/view/bsb11129280/1
    https://www.digitale-sammlungen.de/en/view/bsb11129280?page=,1
@@ -155,15 +157,15 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```
    http://www.bl.uk/manuscripts/Viewer.aspx?ref=or_6814!1_fs001r
    ```
-1.  [美国][familysearch.org 中國族譜收藏 1239-2014年](https://www.familysearch.org/search/collection/1787988) | [familysearch.org 家譜圖像](https://www.familysearch.org/records/images/)
+1. [美国][familysearch.org 中國族譜收藏 1239-2014年](https://www.familysearch.org/search/collection/1787988) | [familysearch.org 家譜圖像](https://www.familysearch.org/records/images/)
 
-   ```text
-   #自2025年2月13日起，只支持微卷下载，并且只能下载一种格式URL，如下（末尾问号后面会被忽略）：
-   https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DL-LLT2
-   https://www.familysearch.org/ark:/61903/3:1:3QSQ-G991-F9SJ?lang=zh-Hant&i=0
-   ```
+```text
+#自2025年2月13日起，只支持微卷下载，并且只能下载一种格式URL，如下（末尾问号后面会被忽略）：
+https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DL-LLT2
+https://www.familysearch.org/ark:/61903/3:1:3QSQ-G991-F9SJ?lang=zh-Hant&i=0
+```
 
-1.  [美国][柏克莱加州大学东亚图书馆](https://digicoll.lib.berkeley.edu/search?&sf=title&so=a&rm=&p=collection%3A%27EAL%20Chinese%20Rare%20Books%27&ln=en)
+1. [美国][柏克莱加州大学东亚图书馆](https://digicoll.lib.berkeley.edu/search?&sf=title&so=a&rm=&p=collection%3A%27EAL%20Chinese%20Rare%20Books%27&ln=en)
    ```text
    https://digicoll.lib.berkeley.edu/record/73448?ln=en
    ```
@@ -179,23 +181,24 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```text
    https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00024956/manifest.json
    ```
-1.  [日本][国立国会图书馆](http://dl.ndl.go.jp/)
+1. [日本][国立国会图书馆](http://dl.ndl.go.jp/)
 
-   ```text
-   https://dl.ndl.go.jp/api/iiif/2592420/manifest.json
-   https://dl.ndl.go.jp/pid/2545997
-   https://dl.ndl.go.jp/pid/2532360/1/1
-   ```
-1.  [日本][E国宝e-Museum]( https://emuseum.nich.go.jp/)
+```text
+https://dl.ndl.go.jp/api/iiif/2592420/manifest.json
+https://dl.ndl.go.jp/pid/2545997
+https://dl.ndl.go.jp/pid/2532360/1/1
+```
+
+1. [日本][E国宝e-Museum]( https://emuseum.nich.go.jp/)
    ```text
    https://emuseum.nich.go.jp/detail?content_base_id=100168&content_part_id=009&langId=zh&webView=
    https://emuseum.nich.go.jp/iiifapi/100243001/manifest.json
    ```
-1.  [日本][宫内厅书陵部](https://db2.sido.keio.ac.jp/kanseki/T_bib_search.php)
+1. [日本][宫内厅书陵部](https://db2.sido.keio.ac.jp/kanseki/T_bib_search.php)
    ```text
    https://db2.sido.keio.ac.jp/kanseki/bib_frame?id=006754
    ```
-1.  [日本][东京大学东洋文化研究所](http://shanben.ioc.u-tokyo.ac.jp/list.php)
+1. [日本][东京大学东洋文化研究所](http://shanben.ioc.u-tokyo.ac.jp/list.php)
    ```text
    http://shanben.ioc.u-tokyo.ac.jp/main_p.php?nu=C5613401&order=rn_no&no=00870
    ```
@@ -212,17 +215,17 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```text
    https://archive.wul.waseda.ac.jp/kosho/ri08/ri08_01899/
    ```
-1. [日本][国書數據庫（古典籍）](https://kokusho.nijl.ac.jp/)   
+1. [日本][国書數據庫（古典籍）](https://kokusho.nijl.ac.jp/)
    ```text
    https://kokusho.nijl.ac.jp/biblio/100270332
    ```
 
-1.  [日本][京都大学人文科学研究所](http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/top.html)
+1. [日本][京都大学人文科学研究所](http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/top.html)
    ```text
    http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/ShiSanJingZhuShu/html/A002menu.html
    ```
 
-1.  [日本][国立历史民俗博物馆](https://khirin-a.rekihaku.ac.jp/)
+1. [日本][国立历史民俗博物馆](https://khirin-a.rekihaku.ac.jp/)
    ```text
    单册URL:
    https://khirin-a.rekihaku.ac.jp/sohanshiki/h-172-1
@@ -243,11 +246,11 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```text
    https://dcollections.lib.keio.ac.jp/ja/kanseki/110x-24-1
    ```
-1.  [日本][关西大学图书馆](https://www.iiif.ku-orcas.kansai-u.ac.jp/books)
+1. [日本][关西大学图书馆](https://www.iiif.ku-orcas.kansai-u.ac.jp/books)
    ```text
    https://www.iiif.ku-orcas.kansai-u.ac.jp/books/210185040#?page=1
    ```
-1.  [日本][駒澤大學電子貴重書庫](http://repo.komazawa-u.ac.jp/opac/repository/collections/)
+1. [日本][駒澤大學電子貴重書庫](http://repo.komazawa-u.ac.jp/opac/repository/collections/)
    ```text
    http://repo.komazawa-u.ac.jp/opac/repository/collections/37751/
    ```
@@ -264,14 +267,14 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    https://da.library.ryukoku.ac.jp/page/220901
    ```
 
-
 ### 其它数字图书馆：
+
 1. [世界][國際敦煌項目](http://idp.nlc.cn/)   
    注：需先搜索关键词，例如`8210`，并且URL中含有`uid=xxxx`，短时间内有效，请在搜索结果后尽快下载。
    ```text
    http://idp.nlc.cn/database/oo_scroll_h.a4d?uid=47355195088;recnum=0;index=2
    ```
-1.  [韩国][奎章閣韓國語研究所](https://kyudb.snu.ac.kr/book/list.do)   
+1. [韩国][奎章閣韓國語研究所](https://kyudb.snu.ac.kr/book/list.do)   
    注：在图书简介页面，右侧稍下方有 `URL복사` 链接，点击后可获取当前图书URL。
    ```text
    https://kyudb.snu.ac.kr/book/view.do?book_cd=GR35058_00
@@ -292,7 +295,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    http://kostma.korea.ac.kr/viewer/viewerDes?uci=RIKS+CRMA+KSM-WZ.0000.0000-20090715.AS_BC_485&bookNum=&pageNum=
    ```
 
-1.  [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)  
+1. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)
    ```text
    https://viewer.rsl.ru/ru/rsl01008472836?page=1&rotate=0&theme=white
    ```
@@ -308,7 +311,8 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```
 
 1. [中国][四川古籍](https://guji.sclib.org/)、[云南古籍](https://msq.ynlib.cn/)、[湖北古籍方志](https://gjpt.library.hb.cn:8991)  、[江苏古籍](http://zggj.jslib.org.cn/)   
-使用 F12 打开浏览器【开发者工具】，复制图像碎片网址。 图片网址 /tiles/ 后面的内容删除，改成 /tiles/infos.json 即可。或复制以下网址，手动替换图书ID `/图书ID/tiles/` 。
+   使用 F12 打开浏览器【开发者工具】，复制图像碎片网址。 图片网址 /tiles/ 后面的内容删除，改成 /tiles/infos.json
+   即可。或复制以下网址，手动替换图书ID `/图书ID/tiles/` 。
 
    ```text
    // 湖北古籍方志 
@@ -324,6 +328,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
 
 例如：四川古籍《于湖居士文集》 页面网址：https://guji.sclib.org/#/book_detail?id=1101 它的图片ID是 1101
 实际的下载网址是：
+
    ```text
    https://guji.sclib.org/medias/1101/tiles/infos.json
    ```
