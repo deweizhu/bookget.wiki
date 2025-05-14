@@ -164,18 +164,11 @@ https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DL-LLT2
 https://www.familysearch.org/ark:/61903/3:1:3QSQ-G991-F9SJ?lang=zh-Hant&i=0
 ```
 
-11. [美国][史密森尼学会Smithsonian Institution](https://www.si.edu/) [中国艺术合集](https://asia-archive.si.edu/collections-area/chinese/)   
-    注：中国艺术合集，需要手动查找IIIF **View Manifest** 或 **View Mirador Viewer** 链接，即格式类似下面第2、第3行URL。
-```
-https://www.si.edu/object/thatched-hut-dreaming-immortal:fsg_F1939.60
-https://iiif.si.edu/mirador/?manifest=https://ids.si.edu/ids/manifest/FS-F1939.60_Stitched
-https://ids.si.edu/ids/manifest/FS-F1939.60_Stitched
-```
-12.  [美国][柏克莱加州大学东亚图书馆](https://digicoll.lib.berkeley.edu/search?&sf=title&so=a&rm=&p=collection%3A%27EAL%20Chinese%20Rare%20Books%27&ln=en)
+11.  [美国][柏克莱加州大学东亚图书馆](https://digicoll.lib.berkeley.edu/search?&sf=title&so=a&rm=&p=collection%3A%27EAL%20Chinese%20Rare%20Books%27&ln=en)
 ```
 https://digicoll.lib.berkeley.edu/record/73448?ln=en
 ```
-13. [奥地利][国家图书馆](https://onb.digital/search)
+12. [奥地利][国家图书馆](https://onb.digital/search)
 ```
 https://digital.onb.ac.at/OnbViewer/viewer.faces?doc=ABO_%2BZ43213808
 ```
