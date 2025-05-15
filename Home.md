@@ -61,7 +61,7 @@
 1. [日本][国立历史民俗博物馆](https://khirin-a.rekihaku.ac.jp/)
 1. [日本][市立米泽图书馆](https://www.library.yonezawa.yamagata.jp/dg/zen.html)
 1. [日本][庆应义塾大学图书馆](https://dcollections.lib.keio.ac.jp/ja/kanseki)
-1. [日本][关西大学图书馆](https://www.iiif.ku-orcas.kansai-u.ac.jp/books)
+1. [日本][关西大学图书馆](https://www.iiif.ku-orcas.kansai-u.ac.jp/)
 1. [日本][駒澤大學電子貴重書庫](http://repo.komazawa-u.ac.jp/opac/repository/collections/)
 1. [日本][大阪府立圖書館](https://da.library.pref.osaka.jp/)
 1. [日本][東京国立博物館](https://webarchives.tnm.jp/dlib/search)
