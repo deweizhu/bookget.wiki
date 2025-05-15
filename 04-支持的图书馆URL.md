@@ -179,7 +179,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
 1. [日本][京都大学图书馆](https://rmda.kulib.kyoto-u.ac.jp/)
 
    ```text
-   https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00024956/manifest.json
+   https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00023161/manifest.json
    ```
 1. [日本][国立国会图书馆](http://dl.ndl.go.jp/)
 
@@ -227,15 +227,8 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
 
 1. [日本][国立历史民俗博物馆](https://khirin-a.rekihaku.ac.jp/)
    ```text
-   单册URL:
    https://khirin-a.rekihaku.ac.jp/sohanshiki/h-172-1
-   https://khirin-a.rekihaku.ac.jp/sohanshiki/h-173-1
-   
-   多册URL，使用和“批量下载”相同格式，但是无需修改config.ini中配置。
-   如：第1-9册，第10-90册。用圆括号包围数字。   
-   
-   https://khirin-a.rekihaku.ac.jp/sohanshiki/h-172-(1-90)
-   https://khirin-a.rekihaku.ac.jp/sohankanjo/h-173-(1-61)
+   https://khirin-a.rekihaku.ac.jp/manifests/sohan_shiki/H-172-01.json
    ```
 1. [日本][市立米泽图书馆](https://www.library.yonezawa.yamagata.jp/dg/zen.html)
    ```text
@@ -245,10 +238,11 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
 1. [日本][庆应义塾大学图书馆](https://dcollections.lib.keio.ac.jp/ja/kanseki)
    ```text
    https://dcollections.lib.keio.ac.jp/ja/kanseki/110x-24-1
+   https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/KAN/110X-24-1/manifest.json
    ```
-1. [日本][关西大学图书馆](https://www.iiif.ku-orcas.kansai-u.ac.jp/books)
+1. [日本][关西大学图书馆](https://www.iiif.ku-orcas.kansai-u.ac.jp/)
    ```text
-   https://www.iiif.ku-orcas.kansai-u.ac.jp/books/210185040#?page=1
+   https://www.iiif.ku-orcas.kansai-u.ac.jp/iiif/books/210185040/manifest.json
    ```
 1. [日本][駒澤大學電子貴重書庫](http://repo.komazawa-u.ac.jp/opac/repository/collections/)
    ```text
