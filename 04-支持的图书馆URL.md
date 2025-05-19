@@ -246,7 +246,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```
 1. [日本][駒澤大學電子貴重書庫](http://repo.komazawa-u.ac.jp/opac/repository/collections/)
    ```text
-   http://repo.komazawa-u.ac.jp/opac/repository/collections/37751/
+   https://wwwopac.komazawa-u.ac.jp/mmd/manifest/1/700/37751.json
    ```
 1. [日本][大阪府立圖書館](https://da.library.pref.osaka.jp/)
    ```text
