@@ -1,9 +1,7 @@
 欢迎来到 bookget wiki！在这里，我们一起学习使用 bookget 。
 
 #  
-
 以下图书馆排名不分先后，按地区划分。
-- 最后更新： 2025/5/14
 
 ### 中国地区数字图书馆：
 
@@ -76,4 +74,5 @@
 1. [俄罗斯][国家图书馆](https://search.rsl.ru/en#ef=1&af=1&l=315)
 1. [越南][汉喃古籍文献典藏数位化计划](https://lib.nomfoundation.org/collection/1/)
 1. [越南][国家图书馆汉农图书馆](http://hannom.nlv.gov.vn/ )
+
     

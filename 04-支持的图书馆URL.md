@@ -1,7 +1,5 @@
 bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址（URL）格式不同。
 
-最后更新： 2025/5/14
-
 ### 中国地区数字图书馆：
 
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
