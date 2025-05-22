@@ -17,7 +17,7 @@ bookget 是一款基于现代高级编程 golang 编写的软件，它只有一�
 
 ![](https://zhudw.cn/wiki/0005.png)
 
-到这儿，我们已经完成了高级的“系统变量设置”，从此，使用 bookget 再也不需要配置环境了，这是一个既安全又一劳永逸的方法。与之搭配使用的其它辅助软件，例如dezoomify-rs，只需要放在 `D:\bookget ` 目录下，就可以使用了。
+到这儿，我们已经完成了高级的“系统变量设置”，从此，使用 bookget 再也不需要配置环境了，这是一个既安全又一劳永逸的方法。
 
 最后，我们从Windows开始菜单中找到「命令提示符」或[Windows Terminal终端](https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701?hl=zh-cn&gl=cn&rtc=1)，打开它。输入命令，即可开始下载。
 ```
@@ -35,32 +35,20 @@ bookget -i urls.txt
 
 ### 在 MacOSX 上安装bookget 
 
-让我们再一次“简单粗暴”，在MacOSX系统下，打开「Terminal终端」（或者名字是 Bash / Shell / iTerm2，这不重要)。
+在MacOSX系统下，打开「Terminal终端」（或者名字是 iTerm2，这不重要)。
 输入以下命令按“回车键Enter”：
 ```
-#如果你的电脑没有安装wget，请手动从浏览器中下载bookget压缩包
-wget https://github.com/deweizhu/bookget/releases/download/25.0213/bookget-25.0213.macOS-arm64.tar.bz2
-#解压缩
-tar -xvf bookget-25.0213.macOS-arm64.tar.bz2
-cd bookget-25.0213.macOS-arm64
-sudo cp bookget /usr/local/bin/
+curl -L -o bookget https://github.com/deweizhu/bookget/releases/download/v25.0517/bookget-macos-arm64
+chmod 755 bookget
 ```
-
-如果需要使用`dezoomify-rs` ，可以多输入下面一条命令，按“回车键Enter”。   
-`sudo cp dezoomify-rs /usr/local/bin/`
-
 
 ### 在 Linux上安装bookget 
 
-让我们再一次“简单粗暴”，在Linux系统下，打开「Terminal终端」（或者名字是 Bash / Shell / iTerm2，这不重要)。
+在Linux系统下，打开「Terminal终端」（或者名字是 bash ，这不重要)。
 输入以下命令按“回车键Enter”：
 ```
-wget https://github.com/deweizhu/bookget/releases/download/25.0213/bookget-25.0213.linux-amd64.tar.bz2
-tar -xvf bookget-25.0213.linux-amd64.tar.bz2
-cd bookget-25.0213.linux-amd64
-sudo cp bookget /usr/local/bin/
+curl -L -o bookget https://github.com/deweizhu/bookget/releases/download/v25.0517/bookget-linux 
+chmod 755 bookget
 ```
-注意，如果需要使用`dezoomify-rs` ，可以多输入下面一条命令，按“回车键Enter”。   
-`sudo cp dezoomify-rs /usr/local/bin/`
 
 
