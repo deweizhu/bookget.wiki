@@ -14,11 +14,6 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    http://read.nlc.cn/OutOpenBook/OpenTwoObjectBook?aid=403&bid=70497.0&cid=125156
    http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001060125
    ```
-1. [中国][中华古籍智慧服务平台](https://guji.nlc.cn/)
-   ```text
-   https://guji.nlc.cn/resource/resourceDetail?id=1001254&type=ziyuan
-   ```
-
 1. [中国][香港中文大学图书馆](https://repository.lib.cuhk.edu.hk/sc/collection)
    ```text
    https://repository.lib.cuhk.edu.hk/sc/item/cuhk-412225#page/1/mode/2up

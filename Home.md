@@ -6,7 +6,6 @@
 ### 中国地区数字图书馆：
 
 1. [中国][国家图书馆](http://read.nlc.cn/thematDataSearch/toGujiIndex)
-1. [中国][中华古籍智慧服务平台](https://guji.nlc.cn/)
 1. [中国][香港中文大学图书馆](https://repository.lib.cuhk.edu.hk/sc/collection)
 1. [中国][香港科技大学图书馆](https://lbezone.ust.hk/)
 1. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)
