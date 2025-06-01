@@ -28,7 +28,8 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
 1. [中国][广州大典](http://gzdd.gzlib.gov.cn/Hrcanton/)   
    注：可通过微信小程序【粤通读】注册读者证。
    ```text
-   https://gzdd.gzlib.org.cn/website/gzddDatabase/articleFulltext?id=GZDD022601004
+   https://gzdd.gzlib.org.cn/website/gzddDatabase/articleFulltext?id=GZDD034603002
+   https://gzdd.gzlib.org.cn/website/gzddDatabase/articleDetails?id=GZDD034603002
    ```
 1. [中国][深圳市古籍数字图书馆](https://yun.szlib.org.cn/stgj2021/)   
    注：可通过微信小程序【粤通读】注册读者证。
