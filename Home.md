@@ -29,7 +29,7 @@
 
 1. [美国][哈佛大学图书馆](https://hollis.harvard.edu/) / [哈佛燕京图书馆](https://gj.library.sh.cn/org/harvard) / [
    Chinese Rare Books](https://curiosity.lib.harvard.edu/chinese-rare-books/browse)
-1. [美国][hathitrust数字图书馆](https://www.hathitrust.org/)
+1. [~~美国~~][~~hathitrust数字图书馆~~](https://www.hathitrust.org/) ~~已失效~~
 1. [美国][普林斯顿大学图书馆](https://library.princeton.edu/)
 1. [美国][国会图书馆](https://www.loc.gov/collections/chinese-rare-books/)
 1. [美国][斯坦福大学图书馆](https://searchworks.stanford.edu/?f%5Baccess_facet%5D%5B%5D=Online&f%5Bbuilding_facet%5D%5B%5D=East+Asia&f%5Bformat_main_ssim%5D%5B%5D=Book&f%5Blanguage%5D%5B%5D=Chinese&utf8=%E2%9C%93)

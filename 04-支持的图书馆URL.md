@@ -106,7 +106,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    https://iiif.lib.harvard.edu/manifests/drs:53262215
    ```
 
-1. [美国][hathitrust数字图书馆](https://www.hathitrust.org/)
+1. [~~美国~~][~~hathitrust数字图书馆~~](https://www.hathitrust.org/) ~~已失效~~
    ```text
    https://babel.hathitrust.org/cgi/pt?id=uc1.c087423515
    ```
