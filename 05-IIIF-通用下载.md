@@ -12,7 +12,10 @@ IIIF是一种业界标准，凡使用此标准的网站，都有提供IIIF Manif
  ![](https://zhudw.cn/wiki/0029.png)
 3. 粘贴到 bookget 中，按回车键开始下载。 或者使用终端运行以下命令，下载高清图。
 ```shell
-bookget  "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90062819/manifest.json"
+# -d=0或flase 表示不使用拼图模式，一般情况无需添加。
+# 法国图书馆是特例，它不是标准IIIF v2/v3。
+
+bookget -d=false "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90062819/manifest.json"
 ```
 
 
