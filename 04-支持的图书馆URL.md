@@ -254,6 +254,10 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
    ```text
    https://da.library.ryukoku.ac.jp/page/220901
    ```
+1. [日本][東北大學-狩野文庫](https://touda.tohoku.ac.jp/collection/database/library/collection/kano)
+   ```text
+   https://touda.tohoku.ac.jp/collection/iiif/0/metadata/10010000027002/manifest.json
+   ```  
 
 ### 其它数字图书馆：
 

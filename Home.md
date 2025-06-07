@@ -64,6 +64,8 @@
 1. [日本][大阪府立圖書館](https://da.library.pref.osaka.jp/)
 1. [日本][東京国立博物館](https://webarchives.tnm.jp/dlib/search)
 1. [日本][龍谷大學圖書館-貴重資料](https://da.library.ryukoku.ac.jp/)
+1. [日本][東北大學-狩野文庫](https://touda.tohoku.ac.jp/collection/database/library/collection/kano)
+
 
 ### 其它数字图书馆：
 
