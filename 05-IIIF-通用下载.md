@@ -1,7 +1,9 @@
 
-IIIF是一种业界标准，凡使用此标准的网站，都有提供IIIF Manifest 链接，如哈佛大学、牛津大学等图书馆。适用性更广，理论上所有支持IIIF的图书馆都可以下载。
+IIIF是一种业界标准，凡使用此标准的网站，都有提供IIIF Manifest URI 链接，日本、美国等大部分高校图书馆，均采用IIIF标准。 理论上凡是IIIF v2/v3 标准的网站，都可以使用 bookget 下载。
+
 ![IIIF](https://zhudw.cn/wiki/iiif-logo.svg)
-一般在图书阅读正文页，IIIF图标 (见上图) 的指向链接是 IIIF Manifest URL `https://***/manifest.json`，复制URI, 粘贴到最新版 bookget 中即可下载。
+
+- 一般在图书阅读正文页，IIIF图标 (见上图) 的指向链接是 IIIF Manifest URL `https://***/manifest.json`，复制URI, 粘贴到最新版 bookget 中即可下载。
 
 
 #### 手动查找
