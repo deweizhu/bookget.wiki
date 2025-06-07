@@ -16,5 +16,3 @@ bookget  "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90062819/manifest.json"
 ```
 
 
-
-
