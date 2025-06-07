@@ -1,10 +1,12 @@
 
 IIIF是一种业界标准，凡使用此标准的网站，都有提供IIIF Manifest 链接，如哈佛大学、牛津大学等图书馆。适用性更广，理论上所有支持IIIF的图书馆都可以下载。
+![IIIF](https://zhudw.cn/wiki/iiif-logo.svg)
+一般在图书阅读正文页，IIIF图标 (见上图) 的指向链接是 IIIF Manifest URL `https://***/manifest.json`，复制URI, 粘贴到最新版 bookget 中即可下载。
 
-一般在图书阅读正文页，图标![IIIF](https://iiif.io/assets/images/logos/logo-sm.png)的指向链接是 IIIF URL `manifest.json`，复制它即可用 bookget 下载。
+
 #### 手动查找
 1. 以法国国家图书馆为例，其它也大同小异。打开 https://gallica.bnf.fr/view3if/ga/ark:/12148/btv1b90062819
-2. 点击右上角【i】图标，复制 IIIF URL `manifest.json`，如下图：
+2. 点击右上角【i】图标，复制 IIIF Manifest URL `https://***/manifest.json`，如下图：
  ![](https://zhudw.cn/wiki/0029.png)
 3. 粘贴到 bookget 中，按回车键开始下载。 或者使用终端运行以下命令，下载高清图。
 ```shell
