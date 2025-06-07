@@ -128,7 +128,7 @@ bookget 目前仅支持约50+个数字图书馆。请注意每个网站的网址
 
 1. [美国][斯坦福大学图书馆](https://searchworks.stanford.edu/?f%5Baccess_facet%5D%5B%5D=Online&f%5Bbuilding_facet%5D%5B%5D=East+Asia&f%5Bformat_main_ssim%5D%5B%5D=Book&f%5Blanguage%5D%5B%5D=Chinese&utf8=%E2%9C%93)
    ```text
-   #单册下载，手动查找IIIF manifest
+   #单册下载，手工查找IIIF manifest
    https://purl.stanford.edu/ps830cb4030/iiif/manifest
    https://purl.stanford.edu/bk647km0637/iiif/manifest
    https://purl.stanford.edu/gw762st1671/iiif/manifest
