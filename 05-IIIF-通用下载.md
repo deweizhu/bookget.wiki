@@ -16,6 +16,12 @@ IIIF是一种业界标准，凡使用此标准的网站，都有提供IIIF Manif
 # 法国图书馆是特例，它不是标准IIIF v2/v3。
 
 bookget -d=false "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90062819/manifest.json"
+
+# 或指定 --format 参数，参考值：
+# --format="full/full/0/default.jpg" 
+# --format="full/max/0/default.jpg"
+# --format="full/pct:100/0/default.jpg"
+bookget -d=0 --format="full/full/0/native.jpg" "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90062819/manifest.json"
 ```
 
 
