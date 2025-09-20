@@ -21,7 +21,7 @@
 1. [中国][江苏高校珍贵古籍](https://jsgxgj.nju.edu.cn/#/resource/home)
 1. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 1. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
-1. [中国][浙江宁波天一阁博物院](https://gj.tianyige.com.cn)
+1. ~~[中国][浙江宁波天一阁博物院](https://gj.tianyige.com.cn)~~
 1. [中国][抗日战争与近代中日关系文献数据平台](https://www.modernhistory.org.cn)
 
 
