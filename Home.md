@@ -22,7 +22,7 @@
 1. [中国][山东省诸城市图书馆](http://124.134.220.209:8100/index.php)
 1. [中国][中央美術學院圖書館](http://lib.cafa.edu.cn/digital-library.html)
 1. [中国][抗日战争与近代中日关系文献数据平台](https://www.modernhistory.org.cn)
-
+1. [中国][甘肃省图书馆古籍数字化平台](https://zszy.gslib.com.cn/)
 
 
 ### 欧美数字图书馆：
@@ -41,6 +41,7 @@
    [美国][familysearch.org 家譜圖像](https://www.familysearch.org/records/images/)
 1. [美国][柏克莱加州大学东亚图书馆](https://digicoll.lib.berkeley.edu/search?&sf=title&so=a&rm=&p=collection%3A%27EAL%20Chinese%20Rare%20Books%27&ln=en)
 1. [奥地利][国家图书馆](https://onb.digital/search)
+1. [美国][archive.org](https://archive.org)
 
 ### 日本数字图书馆：
 
